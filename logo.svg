@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="249" height="78" viewBox="0 0 249 78">
+<g transform="scale(.95)"><circle cx="50" cy="20" r="15" fill="#de833d"/>
+<path fill="#fff" d="M10 57 39 16 52 30 64 20 92 57Z"/>
+<g fill="none" stroke="#104938" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 55 37 21 57 44M48 33 62 20 95 55M26 36l12-4 5 8 6-4M55 30l8 4 6-5"/>
+<path id="curl" d="M50 72C45 52 20 69 20 52c0-13 21-12 17 0-1 4-7 4-7 0M50 72V48"/>
+<use href="#curl" transform="translate(100) scale(-1 1)"/></g></g>
+<g fill="#104938" font-family="Georgia,serif"><text x="105" y="44" font-size="46" font-weight="bold" letter-spacing="-2">Alatoo</text><text x="108" y="65" font-family="Arial,sans-serif" font-size="14" letter-spacing="4.6">JOURNEYS</text></g></svg>
